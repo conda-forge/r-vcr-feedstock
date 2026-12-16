@@ -3,7 +3,7 @@
 
 package:
   name: r-vcr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4f87911c3edabd20b85f5737c83bbfa3b1ae7b16a6d9439b0617389cb9338fe4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
